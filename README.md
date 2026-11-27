@@ -19,4 +19,4 @@ Atualmente, estudo Python e SQL, desenvolvendo projetos pessoais para aprimorar 
   
 ## Contato
 
-- LinkedIn: (colocaremos seu link aqui)
+- LinkedIn: https://www.linkedin.com/in/matheuscsantana
